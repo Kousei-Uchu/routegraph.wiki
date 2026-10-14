@@ -9,6 +9,7 @@ Routegraph is a small TypeScript library for modeling apps as directed graphs of
 - [[Variables]]
 - [[Schemas]]
 - [[Pathfinding]]
+- [[Route-Planning]]
 - [[Instructions]]
 - [[Extensions]]
 - [[Runtime]]

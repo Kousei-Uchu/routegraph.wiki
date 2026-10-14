@@ -23,4 +23,4 @@ Rules:
 - `src -> dst [attrs] { DO TYPE { json } }`.
 - Reverse edges are never inferred.
 - Costs are non-negative.
-EOF
+- Use `repeat=N` or `repeat=$VAR$` after a `DO` payload for "do this N times". Do not write the same `DO` line several times, and remember cost is per edge, not per repetition.

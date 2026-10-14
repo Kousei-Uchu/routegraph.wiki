@@ -4,6 +4,7 @@
 - [[Variables]]
 - [[Schemas]]
 - [[Pathfinding]]
+- [[Route-Planning]]
 - [[Instructions]]
 - [[Extensions]]
 - [[Runtime]]
